@@ -1,0 +1,19 @@
+@CleanArchitectureDemo_HostAddress = http://localhost:5243
+
+GET {{CleanArchitectureDemo_HostAddress}}/api/products/
+Accept: application/json
+###
+
+POST {{CleanArchitectureDemo_HostAddress}}/api/products/
+Content-Type: application/json
+
+{
+    "name": "Product 1",
+    "description": "Description of Product 1",
+    "price": 10.99
+}
+
+###
+
+GET {{CleanArchitectureDemo_HostAddress}}/api/products/page/10/size/10
+Accept: application/json  
